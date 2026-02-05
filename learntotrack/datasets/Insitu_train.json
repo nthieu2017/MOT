@@ -1,0 +1,49 @@
+{
+    "sequences": [
+        {
+            "jsondir": "../../data/tracking/Insitu/Black Car Follow/annotations",
+            "imagedir": "../../data/tracking/Insitu/Black Car Follow",
+            "movingcamera": true
+        },
+        {
+            "jsondir": "../../data/tracking/Insitu/White HGV follow/annotations",
+            "imagedir": "../../data/tracking/Insitu/White HGV follow",
+            "movingcamera": true
+        },
+        {
+            "jsondir": "../../data/tracking/Insitu/Black SUV follow 2/annotations",
+            "imagedir": "../../data/tracking/Insitu/Black SUV follow 2",
+            "movingcamera": true
+        },
+        {
+            "jsondir": "../../data/tracking/Insitu/Black SUV follow with tunnel and trees/annotations",
+            "imagedir": "../../data/tracking/Insitu/Black SUV follow with tunnel and trees",
+            "movingcamera": true
+        },
+        {
+            "jsondir": "../../data/tracking/Insitu/White Car follow with trres/annotations",
+            "imagedir": "../../data/tracking/Insitu/White Car follow with trres",
+            "movingcamera": true
+        },
+        {
+            "jsondir": "../../data/tracking/Insitu/Silver MPV follow/annotations",
+            "imagedir": "../../data/tracking/Insitu/Silver MPV follow",
+            "movingcamera": true
+        },
+        {
+            "jsondir": "../../data/tracking/Insitu/Small truck white follow/annotations",
+            "imagedir": "../../data/tracking/Insitu/Small truck white follow",
+            "movingcamera": true
+        },
+        {
+            "jsondir": "../../data/tracking/Insitu/white Pickup Follow/annotations",
+            "imagedir": "../../data/tracking/Insitu/white Pickup Follow",
+            "movingcamera": true
+        },
+        {
+            "jsondir": "../../data/tracking/Insitu/Black Pickup follow with bridges/annotations",
+            "imagedir": "../../data/tracking/Insitu/Black Pickup follow with bridges",
+            "movingcamera": true
+        }
+    ]
+}

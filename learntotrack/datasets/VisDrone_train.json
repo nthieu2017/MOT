@@ -1,0 +1,394 @@
+{
+    "sequences": [
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000013_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000013_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000013_01073_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000013_01073_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000013_01392_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000013_01392_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000020_00406_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000020_00406_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000071_03240_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000071_03240_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000072_04488_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000072_04488_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000072_05448_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000072_05448_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000072_06432_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000072_06432_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000076_00720_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000076_00720_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000079_00480_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000079_00480_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000084_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000084_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000099_02109_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000099_02109_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000124_00944_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000124_00944_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000126_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000126_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000138_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000138_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000140_01590_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000140_01590_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000143_02250_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000143_02250_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000145_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000145_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000150_02310_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000150_02310_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000218_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000218_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000222_03150_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000222_03150_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000239_03720_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000239_03720_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000239_12336_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000239_12336_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000243_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000243_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000244_01440_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000244_01440_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000248_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000248_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000263_03289_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000263_03289_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000264_02760_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000264_02760_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000266_03598_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000266_03598_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000266_04830_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000266_04830_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000270_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000270_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000273_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000273_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000278_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000278_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000279_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000279_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000281_00460_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000281_00460_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000288_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000288_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000289_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000289_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000289_06922_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000289_06922_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000295_02300_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000295_02300_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000300_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000300_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000307_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000307_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000308_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000308_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000308_01380_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000308_01380_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000309_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000309_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000315_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000315_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000316_01288_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000316_01288_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000323_01173_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000323_01173_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000326_01035_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000326_01035_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000329_04715_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000329_04715_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000342_04692_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000342_04692_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000352_05980_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000352_05980_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000357_00920_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000357_00920_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000360_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000360_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000361_02323_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000361_02323_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000363_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000363_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-train/sequences/uav0000366_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000366_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-val/sequences/uav0000086_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000086_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-val/sequences/uav0000117_02622_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000117_02622_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-val/sequences/uav0000137_00458_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000137_00458_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-val/sequences/uav0000182_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000182_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-val/sequences/uav0000268_05773_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000268_05773_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-val/sequences/uav0000305_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000305_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000009_03358_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000009_03358_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000073_00600_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000073_00600_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000073_04464_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000073_04464_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000077_00720_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000077_00720_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000088_00290_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000088_00290_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000119_02301_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000119_02301_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000120_04775_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000120_04775_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000161_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000161_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000188_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000188_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000201_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000201_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000249_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000249_00001_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000249_02688_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000249_02688_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000297_00000_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000297_00000_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000297_02761_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000297_02761_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000306_00230_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000306_00230_v",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000355_00001_v",
+            "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000355_00001_v",
+            "movingcamera": true
+        }
+    ]
+}

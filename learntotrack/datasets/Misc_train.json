@@ -1,0 +1,19 @@
+{
+    "sequences": [
+        {
+            "jsondir": "../../data/tracking/Misc/bazar2/gtjson",
+            "imagedir": "../../data/tracking/Misc/bazar2",
+            "augprms": {"p_occ": 0, "p_detect_fail": 0}
+        },
+        {
+            "jsondir": "../../data/tracking/Misc/clemson0_3/gtjson",
+            "imagedir": "../../data/tracking/Misc/clemson0_3",
+            "augprms": {"p_occ": 0, "p_detect_fail": 0}
+        },
+        {
+            "jsondir": "../../data/tracking/Misc/sample2/gtjson",
+            "imagedir": "../../data/tracking/Misc/sample2",
+            "augprms": {"p_occ": 0, "p_detect_fail": 0}
+        }
+    ]
+}

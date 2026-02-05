@@ -1,0 +1,175 @@
+{
+"workmode": "traintrackset",
+"force_compute_newfeatues":0,
+"modelname": "AddOnRes50_dis_140_12_Occ40C",
+"modelname1": "Dummy",    
+"netmodel1":  "PreNorm_140_18",
+"netmodel":  "AddOnRes50_dis_140_12",    
+"basenetfile1": "backup/TSF_140_12_2mix/best_model.pt",    
+"init_modelfile1": "backup/AppMot_240_66NoApp/best_model.pt",
+"pretrained_appmodel": "../vismetric/resnet50.pt",
+"metric_learning": "Contrastive",  
+"simulated_motion": 0.5,
+"timestep": 0.1,
+"normimsize": 4,
+"v_loss_weight1": 0,
+"resid_weight": 0.01,
+"learning_rate": 1,
+"optimizer": "SGD",
+"seed": 31,
+"max_noimprovements":20,
+"eval_interval": 4000,
+"max_track_length": 100,
+"numtargets":20,
+"max_data_length": 1000,
+"p_static1":0.01,
+"p_difclt": 0.3,    
+"p_nonlinear":0.5,
+"p_use_sensor": 0.5,
+"noise1": 0.6,
+"smpl_noise": 3,    
+"start_iter":-1,
+"batchsize": 4,
+"accum_grad1":5,
+"flipboxes": true,
+"shiftboxes":true,
+"app_duplicate": 0,
+"maxiterations": 2000000,
+"vmax": 40, 
+"maxocclength": 40,
+"eval_options":
+{
+    "ntest": 2000, 
+    "testdata_on_disk": false,    
+    "batchsize":4,
+    "ignore_max_data_length":false,
+    "max_data_length": 1500,
+    "maxocclength": 10
+},
+"model_specifics":
+{
+    "AppMot_useapp": 2,
+    "AppMot_usemot": 1,
+    "AppMot_frozenmot": true
+},
+"trainsequences1": [
+	{
+		"jsondir": "../../data/tracking/Insitu/Black Car Follow/annotations",
+		"imagedir": "../../data/tracking/Insitu/Black Car Follow",
+        "movingcamera": true
+	},
+    {
+		"jsondir": "../../data/tracking/Insitu/Black SUV follow 2/annotations",
+		"imagedir": "../../data/tracking/Insitu/Black SUV follow 2",
+        "movingcamera": true
+	}],
+"trainsequences1": [
+	{
+		"jsondir": "../../data/tracking/BDD100K/jsonlabels/train/026c7465-309f6d33",
+		"imagedir": "/run/determined/workdir/persist/data/public_datasets/bdd100k/images/track/train/026c7465-309f6d33",
+        "movingcamera": true
+	}],
+"trainsequences": [
+    {
+		"datasetjson": "datasets/UAVDT_train.json"
+	},
+    {
+		"datasetjson": "datasets/Insitu_train.json"
+	},
+    {
+		"datasetjson": "datasets/Misc_train.json"
+	},
+    {
+		"datasetjson": "datasets/MOT17_train.json"
+	},
+    {
+		"datasetjson": "datasets/MOT19_train.json"
+	} ,
+    {
+		"datasetjson": "datasets/MOTSynth_train_sub.json",
+        "sampling_weight": 0.2
+	},
+    {
+		"datasetjson": "datasets/BDD100K_train.json",
+        "sampling_weight": 0.9
+	},
+    {
+		"datasetjson": "datasets/VisDrone_train.json"
+	},
+    {
+		"datasetjson": "datasets/VIRAT_train.json",
+        "sampling_weight": 0.5
+	}    
+],
+"trainsequences1": [
+    {
+		"datasetjson": "datasets/UAVDT_train.json"
+	},
+    {
+		"datasetjson": "datasets/BDD100K_train.json"
+	}
+],    
+"testsequences1": [
+	{
+		"jsondir": "../../data/tracking/BDD100K/jsonlabels/train/026c7465-309f6d33",
+		"imagedir": "/run/determined/workdir/persist/data/public_datasets/bdd100k/images/track/train/026c7465-309f6d33",
+        "movingcamera": true
+	}],
+"testsequences": [
+    {
+        "imagedir": "../../data/tracking/MOT2019/train/CVPR19-01/img1",
+        "jsondir": "../../data/tracking/MOT2019/jsonlabels/GT/CVPR19-01"
+    },
+    {
+        "jsondir": "../../data/tracking/Misc/clemson6/gtjson",
+        "imagedir": "../../data/tracking/Misc/clemson6"
+    },
+    {
+        "jsondir": "../../data/tracking/Insitu/black car follow 2/annotations",
+        "imagedir": "../../data/tracking/Insitu/black car follow 2",
+        "movingcamera": true
+    },
+    {
+        "jsondir": "../../data/tracking/Misc/sample1/gtjson",
+        "imagedir": "../../data/tracking/Misc/sample1"        
+    },
+    {
+        "imagedir": "../../data/tracking/MOT17/train/MOT17-13-FRCNN/img1",
+        "jsondir": "../../data/tracking/MOT17/jsonlabels/GT/MOT17-13",
+        "movingcamera": true
+    },
+    {
+        "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-val/sequences/uav0000339_00001_v",
+        "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000339_00001_v",
+        "movingcamera": true
+    },
+    {
+        "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000370_00001_v",
+        "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000370_00001_v",
+        "movingcamera": true
+    },
+    {
+        "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1306",
+        "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1306",
+        "movingcamera": true
+    },
+    {
+        "imagedir": "../../data/tracking/VIRAT/sequences/VIRAT_S_000207_04_000902_000934/img",
+        "jsondir": "../../data/tracking/VIRAT/sequences/VIRAT_S_000207_04_000902_000934/json"
+    },
+    {
+        "imagedir": "../../data/tracking/VIRAT/sequences/VIRAT_S_040104_08_001353_001470/img",
+        "jsondir": "../../data/tracking/VIRAT/sequences/VIRAT_S_040104_08_001353_001470/json"
+    },
+    {
+        "imagedir": "/run/determined/workdir/persist/data/public_datasets/bdd100k/images/track/val/b2408e45-984ba5aa",
+        "jsondir": "../../data/tracking/BDD100K/jsonlabels/val/b2408e45-984ba5aa",
+        "movingcamera": true
+    },
+    {
+        "imagedir": "/run/determined/workdir/persist/data/public_datasets/bdd100k/images/track/val/b20b69d2-650e674d",
+        "jsondir": "../../data/tracking/BDD100K/jsonlabels/val/b20b69d2-650e674d",
+        "movingcamera": true
+    }
+]
+}

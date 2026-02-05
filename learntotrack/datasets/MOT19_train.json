@@ -1,0 +1,16 @@
+{
+    "sequences": [        
+        {
+            "imagedir": "../../data/tracking/MOT2019/train/CVPR19-02/img1",
+            "jsondir": "../../data/tracking/MOT2019/jsonlabels/GT/CVPR19-02"
+        },
+        {
+            "imagedir": "../../data/tracking/MOT2019/train/CVPR19-03/img1",
+            "jsondir": "../../data/tracking/MOT2019/jsonlabels/GT/CVPR19-03"
+        },
+        {
+            "imagedir": "../../data/tracking/MOT2019/train/CVPR19-05/img1",
+            "jsondir": "../../data/tracking/MOT2019/jsonlabels/GT/CVPR19-05"
+        }
+    ]
+}

@@ -1,0 +1,384 @@
+{
+    "sequences": [
+        {
+            "imagedir": "../../data/tracking/MOTSynth/000/img",
+            "jsondir": "../../data/tracking/MOTSynth/000/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/001/img",
+            "jsondir": "../../data/tracking/MOTSynth/001/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/020/img",
+            "jsondir": "../../data/tracking/MOTSynth/020/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/021/img",
+            "jsondir": "../../data/tracking/MOTSynth/021/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/034/img",
+            "jsondir": "../../data/tracking/MOTSynth/034/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/083/img",
+            "jsondir": "../../data/tracking/MOTSynth/083/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/085/img",
+            "jsondir": "../../data/tracking/MOTSynth/085/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/090/img",
+            "jsondir": "../../data/tracking/MOTSynth/090/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/098/img",
+            "jsondir": "../../data/tracking/MOTSynth/098/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/099/img",
+            "jsondir": "../../data/tracking/MOTSynth/099/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/105/img",
+            "jsondir": "../../data/tracking/MOTSynth/105/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/108/img",
+            "jsondir": "../../data/tracking/MOTSynth/108/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/137/img",
+            "jsondir": "../../data/tracking/MOTSynth/137/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/140/img",
+            "jsondir": "../../data/tracking/MOTSynth/140/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/141/img",
+            "jsondir": "../../data/tracking/MOTSynth/141/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/142/img",
+            "jsondir": "../../data/tracking/MOTSynth/142/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/210/img",
+            "jsondir": "../../data/tracking/MOTSynth/210/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/211/img",
+            "jsondir": "../../data/tracking/MOTSynth/211/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/312/img",
+            "jsondir": "../../data/tracking/MOTSynth/312/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/313/img",
+            "jsondir": "../../data/tracking/MOTSynth/313/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/314/img",
+            "jsondir": "../../data/tracking/MOTSynth/314/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/315/img",
+            "jsondir": "../../data/tracking/MOTSynth/315/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/316/img",
+            "jsondir": "../../data/tracking/MOTSynth/316/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/317/img",
+            "jsondir": "../../data/tracking/MOTSynth/317/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/402/img",
+            "jsondir": "../../data/tracking/MOTSynth/402/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/403/img",
+            "jsondir": "../../data/tracking/MOTSynth/403/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/407/img",
+            "jsondir": "../../data/tracking/MOTSynth/407/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/408/img",
+            "jsondir": "../../data/tracking/MOTSynth/408/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/409/img",
+            "jsondir": "../../data/tracking/MOTSynth/409/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/410/img",
+            "jsondir": "../../data/tracking/MOTSynth/410/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/411/img",
+            "jsondir": "../../data/tracking/MOTSynth/411/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/464/img",
+            "jsondir": "../../data/tracking/MOTSynth/464/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/465/img",
+            "jsondir": "../../data/tracking/MOTSynth/465/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/466/img",
+            "jsondir": "../../data/tracking/MOTSynth/466/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/471/img",
+            "jsondir": "../../data/tracking/MOTSynth/471/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/546/img",
+            "jsondir": "../../data/tracking/MOTSynth/546/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/547/img",
+            "jsondir": "../../data/tracking/MOTSynth/547/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/548/img",
+            "jsondir": "../../data/tracking/MOTSynth/548/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/549/img",
+            "jsondir": "../../data/tracking/MOTSynth/549/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/550/img",
+            "jsondir": "../../data/tracking/MOTSynth/550/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/551/img",
+            "jsondir": "../../data/tracking/MOTSynth/551/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/552/img",
+            "jsondir": "../../data/tracking/MOTSynth/552/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/553/img",
+            "jsondir": "../../data/tracking/MOTSynth/553/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/554/img",
+            "jsondir": "../../data/tracking/MOTSynth/554/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/555/img",
+            "jsondir": "../../data/tracking/MOTSynth/555/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/556/img",
+            "jsondir": "../../data/tracking/MOTSynth/556/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/557/img",
+            "jsondir": "../../data/tracking/MOTSynth/557/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/645/img",
+            "jsondir": "../../data/tracking/MOTSynth/645/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/646/img",
+            "jsondir": "../../data/tracking/MOTSynth/646/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/647/img",
+            "jsondir": "../../data/tracking/MOTSynth/647/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/648/img",
+            "jsondir": "../../data/tracking/MOTSynth/648/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/649/img",
+            "jsondir": "../../data/tracking/MOTSynth/649/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/650/img",
+            "jsondir": "../../data/tracking/MOTSynth/650/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/651/img",
+            "jsondir": "../../data/tracking/MOTSynth/651/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/653/img",
+            "jsondir": "../../data/tracking/MOTSynth/653/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/654/img",
+            "jsondir": "../../data/tracking/MOTSynth/654/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/655/img",
+            "jsondir": "../../data/tracking/MOTSynth/655/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/656/img",
+            "jsondir": "../../data/tracking/MOTSynth/656/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/657/img",
+            "jsondir": "../../data/tracking/MOTSynth/657/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/658/img",
+            "jsondir": "../../data/tracking/MOTSynth/658/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/659/img",
+            "jsondir": "../../data/tracking/MOTSynth/659/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/660/img",
+            "jsondir": "../../data/tracking/MOTSynth/660/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/661/img",
+            "jsondir": "../../data/tracking/MOTSynth/661/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/662/img",
+            "jsondir": "../../data/tracking/MOTSynth/662/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/663/img",
+            "jsondir": "../../data/tracking/MOTSynth/663/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/664/img",
+            "jsondir": "../../data/tracking/MOTSynth/664/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/729/img",
+            "jsondir": "../../data/tracking/MOTSynth/729/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/730/img",
+            "jsondir": "../../data/tracking/MOTSynth/730/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/731/img",
+            "jsondir": "../../data/tracking/MOTSynth/731/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/732/img",
+            "jsondir": "../../data/tracking/MOTSynth/732/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/733/img",
+            "jsondir": "../../data/tracking/MOTSynth/733/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/734/img",
+            "jsondir": "../../data/tracking/MOTSynth/734/json",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/735/img",
+            "jsondir": "../../data/tracking/MOTSynth/735/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/736/img",
+            "jsondir": "../../data/tracking/MOTSynth/736/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/766/img",
+            "jsondir": "../../data/tracking/MOTSynth/766/json",
+            "movingcamera": false
+        },
+        {
+            "imagedir": "../../data/tracking/MOTSynth/767/img",
+            "jsondir": "../../data/tracking/MOTSynth/767/json",
+            "movingcamera": false
+        }
+    ]
+}

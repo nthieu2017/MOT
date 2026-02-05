@@ -1,0 +1,249 @@
+{
+    "sequences": [
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0101",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0101",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0201",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0201",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0202",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0202",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0203",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0203",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0204",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0204",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0205",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0205",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0206",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0206",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0207",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0207",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0208",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0208",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0209",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0209",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0210",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0210",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0301",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0301",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0401",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0401",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0402",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0402",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0403",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0403",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0501",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0501",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0601",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0601",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0602",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0602",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0603",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0603",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0604",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0604",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0605",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0605",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0606",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0606",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0701",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0701",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0702",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0702",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0703",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0703",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0704",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0704",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0801",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0801",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0802",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0802",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0901",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0901",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M0902",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M0902",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1001",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1001",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1002",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1002",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1003",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1003",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1004",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1004",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1005",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1005",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1006",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1006",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1007",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1007",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1008",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1008",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1009",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1009",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1101",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1101",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1102",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1102",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1201",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1201",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1202",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1202",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1301",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1301",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1302",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1302",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1303",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1303",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1304",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1304",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1305",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1305",
+            "movingcamera": true
+        },
+        {
+            "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1401",
+            "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1401",
+            "movingcamera": true
+        }
+    ]
+}

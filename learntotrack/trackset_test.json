@@ -1,0 +1,164 @@
+{
+"workmode": "validatetrackset",
+"modelname1": "backup/FuserMixMOTRes50u_dis_240_12MIXCamt01w4/best_model.pt",
+"modelname1": "backup/FuserMixRes50_dis_240_12/best_model.pt",
+"modelname1": "backup/FuserMixmbMixRes50_dis_240_12MIXCamt01w4/best_model.pt",
+"modelname": "backup/AddOnRes50_dis_140_12/best_model.pt",
+"modelname1": "backup/PreNorm_140_18MIXCamt01w4/best_model.pt",
+"modelname1" : "backup/LayerScale_140_18Mix2CSt01w4/best_model.pt",
+"modelname1" : "backup/PreNorm_140_18E/best_model.pt",    
+"modelname1": "backup/AppMot_240_66NoApp/best_model.pt", 
+"modelname1": "backup/AppMot_240_66RAW/best_model.pt",     
+"modelname1" : "backup/MOTRes50u_dis_240_12/best_model.pt",    
+"modelname1" : "backup/TSF_140_6mix/best_model.pt",    
+"modelname1" : "backup/TSFuser_MixRes50_140_6/best_model.pt",      
+"modelname1" : "backup/MotAppQuerier_240_666/best_model.pt", 
+"modelname1" : "backup/MotAppQuerier_240_666Sm/best_model.pt",     
+"modelname1" : "backup/Querier_140_6/best_model_05_16_24.pt",     
+"jitscript1": {"modelfile": "../tracksetnet/tsbackup/pymbResNet50V2_SeqEnc140_12B/pybest_motmodel.pt",  
+              "prms":[140,3, 1.835], "timescale":0.1, "xyscale": 4.0},
+"seed":  50,
+"rmax": 1.0,
+"dmax": 3,
+"allow_timeconflict":false,
+"noise":2,
+"numtargets": 10,
+"mintracklength":3,
+"max_track_length":100,
+"max_data_length": 1500,
+"p_difclt": 0.3,
+"p_nonlinear":0.3,
+"clustering_algo": "threshold",
+"hier_clustering": false,
+"maxnumclusters": 200000,
+"batchsize": 1,
+"simulated_motion":0,
+"flipboxes": true,
+"shiftboxes":true,
+"nskip" : 1,
+"vmax": 15,
+"amax": 0.1,
+"curvt_max":0.01,    
+"numtestsamples": 2000,
+"selected_objects1": "0 2 6 7 14 18 19 25 30 31 48 49 51 52",
+"datafile1": "xdat/xdat2321.txt",
+"datafile1": "selected_objects.txt",
+"datafile1": "clusters/clst_0.txt",
+"datafile1": "skipnext.txt",
+"datafile1": "xdat/xreverse.txt",
+"datafile1": "xdat/closetargets1.txt",
+"datafile1": "xdat/case1.txt",
+"datafile1": "xdat/false-u-turn.txt",
+"datafiles1": ["xdat/xdat40.txt", "xdat/xdat108.txt", "xdat/xdat156.txt",  
+"xdat/xdat996.txt", "xdat/xdat1269.txt", "xdat/xdat1459.txt", "xdat/xdat1644.txt", "xdat/xdat1729.txt", "xdat/xdat2282.txt", "xdat/xdat2288.txt",
+ "xdat/xdat2312.txt", "xdat/xdat2321.txt", "xdat/xdat2323.txt", "xdat/xdat2323a.txt", "xdat/xdat2629.txt", "xdat/xdat2986.txt", "xdat/xdat3266.txt",
+              "xdat/insitu/xdat86.txt", "xdat/insitu/xdat208.txt", "xdat/insitu/xdat264.txt", "xdat/insitu/xdat318.txt", "xdat/insitu/xdat397.txt"],
+"snapshots1": [{
+		"jsondir": "../../data/tracking/Misc/clemson0_3/gtjson",
+		"imagedir": "../../data/tracking/Misc/clemson0_3",
+        "startframes":[0, 48, 96, 1669, 2926],
+        "p_occ": 0.1,"p_detect_fail": 0.3},
+              {
+		"jsondir": "../../data/tracking/Insitu/Black SUV follow 2/annotations",
+		"imagedir": "../../data/tracking/Insitu/Black SUV follow 2",
+        "movingcamera": "yes",
+        "p_occ": 0.1,"p_detect_fail": 0,
+        "startframes":[100]
+        }
+             ],
+"snapshots1": [{
+		"jsondir": "../../data/tracking/Insitu/Black SUV follow 2/annotations",
+		"imagedir": "../../data/tracking/Insitu/Black SUV follow 2",
+        "movingcamera": "yes",
+        "p_occ": 0.1,"p_detect_fail": 0,
+        "startframes":[200] }
+             ],
+"snapshots1": [{
+		"jsondir": "../../data/tracking/MOT2019/jsonlabels/GT/CVPR19-03",
+		"imagedir": "../../data/tracking/MOT2019/train/CVPR19-03/img1",
+        "startframes":[1620],
+        "track_res":"CVPR19-03",    
+        "p_occ": 0.1,"p_detect_fail": 0.3}
+             ],
+"snapshots1": [{
+		"imagedir": "../../data/tracking/MOTSynth/002/img",
+        "jsondir": "../../data/tracking/MOTSynth/002/json",
+        "movingcamera": false,
+        "startframes":[850],
+        "p_occ": 0,"p_detect_fail": 0}
+             ],    
+"snapshots1": [{
+		"jsondir": "../../data/tracking/Misc/clemson0_3/gtjson",
+		"imagedir": "../../data/tracking/Misc/clemson0_3",
+        "startframes":[2926],
+        "track_res":"clemson0_3", 
+        "p_occ": 0.1,"p_detect_fail": 0.3}
+             ],
+"snapshots": [{
+		"jsondir": "../../data/tracking/BDD100K/jsonlabels/train/026c7465-309f6d33",
+		"imagedir": "/run/determined/workdir/persist/data/public_datasets/bdd100k/images/track/train/026c7465-309f6d33",
+        "startframes":[90],
+        "track_res":"026c7465-309f6d33", 
+        "p_occ": 0.000001,"p_detect_fail": 0.00000003}
+             ],
+"outdir": "clusters",   
+"testsequences1": [
+    {
+        "imagedir": "../../data/tracking/MOT2019/train/CVPR19-01/img1",
+        "jsondir": "../../data/tracking/MOT2019/jsonlabels/GT/CVPR19-01"
+    },
+    {
+        "jsondir": "../../data/tracking/Misc/clemson6/gtjson",
+        "imagedir": "../../data/tracking/Misc/clemson6",
+        "p_occ": 0,
+        "p_detect_fail": 0
+    },
+    {
+        "jsondir": "../../data/tracking/Insitu/Black SUV follow 2/annotations",
+        "imagedir": "../../data/tracking/Insitu/Black SUV follow 2",
+        "movingcamera": true
+    },
+    {
+        "jsondir": "../../data/tracking/Misc/sample1/gtjson",
+        "imagedir": "../../data/tracking/Misc/sample1"        
+    },
+    {
+        "imagedir": "../../data/tracking/MOT17/train/MOT17-13-FRCNN/img1",
+        "jsondir": "../../data/tracking/MOT17/jsonlabels/GT/MOT17-13",
+        "movingcamera": true
+    },
+    {
+        "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-val/sequences/uav0000339_00001_v",
+        "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000339_00001_v",
+        "movingcamera": true
+    },
+    {
+        "imagedir": "../../data/tracking/VisDrone/VisDrone2019-MOT-test-dev/sequences/uav0000370_00001_v",
+        "jsondir": "../../data/tracking/VisDrone/jsonlabels/uav0000370_00001_v",
+        "movingcamera": true
+    },
+    {
+        "imagedir": "../../data/tracking/UAVDT-Benchmark/UAV-benchmark-M/M1306",
+        "jsondir": "../../data/tracking/UAVDT-Benchmark/jsonlabels/GT/M1306",
+        "movingcamera": true
+    },
+    {
+        "imagedir": "../../data/tracking/VIRAT/sequences/VIRAT_S_000207_04_000902_000934/img",
+        "jsondir": "../../data/tracking/VIRAT/sequences/VIRAT_S_000207_04_000902_000934/json"
+    },
+    {
+        "imagedir": "../../data/tracking/VIRAT/sequences/VIRAT_S_040104_08_001353_001470/img",
+        "jsondir": "../../data/tracking/VIRAT/sequences/VIRAT_S_040104_08_001353_001470/json"
+    },
+    {
+        "imagedir": "/run/determined/workdir/persist/data/public_datasets/bdd100k/images/track/val/b2408e45-984ba5aa",
+        "jsondir": "../../data/tracking/BDD100K/jsonlabels/val/b2408e45-984ba5aa",
+        "movingcamera": true
+    },
+    {
+        "imagedir": "/run/determined/workdir/persist/data/public_datasets/bdd100k/images/track/val/b20b69d2-650e674d",
+        "jsondir": "../../data/tracking/BDD100K/jsonlabels/val/b20b69d2-650e674d",
+        "movingcamera": true
+    }
+]
+}
